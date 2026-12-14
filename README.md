@@ -1,3 +1,4 @@
+# ENGLISCH / ENGLISH
 # VirtualScrollContainer (Godot 4 Add-on)
 
 A virtual scroll and layout container for Godot 4 with culling/virtualization, flexible grid and axis layout, mouse/touch drag scrolling, inertia, and a tiled parallax background.
@@ -58,6 +59,7 @@ A virtual scroll and layout container for Godot 4 with culling/virtualization, f
 
 ---
 
+# DEUTSCH / GERMAN
 # VirtualScrollContainer (Godot 4 Add-on)
 
 Ein virtueller Scroll- und Layout-Container für Godot 4 mit Culling/Virtualisierung, flexiblem Raster- und Achsen-Layout, Maus-/Touch-Drag-Scrolling, Trägheit und einem gekachelten Parallax-Hintergrund.
